@@ -1,4 +1,4 @@
-<h1 align="left">Ideas → experiments → systems.</h1>
+<h1 align="left">Ideas → Experiments → Systems.</h1>
 
 <p align="left">
 Research and engineering across intelligent systems, embedded AI, software,
