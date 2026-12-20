@@ -1,137 +1,45 @@
-<h1 align="left">Ideas → Experiments → Systems.</h1>
+# Ideas → Experiments → Systems
 
-<p align="left">
-Research and engineering across intelligent systems, embedded AI, software,
-security, sensing, and connected systems.
-</p>
+I'm Fortunatus Wulnye, a Ph.D. researcher, software engineer and security researcher. I build machine learning that runs on small, low-power devices, and I study how to keep connected systems secure.
 
-<p align="left">
-<strong>Ph.D. researcher · Software engineer · Security researcher</strong>
-</p>
+I'm doing a joint Ph.D. between Université de Sherbrooke (Canada) and IMT Atlantique (France), funded by the Marie Skłodowska-Curie Actions COFUND SEED program. Before that, I worked as a security operations centre (SOC) analyst.
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/fwulnye/">
-    <img src="https://img.shields.io/badge/LinkedIn-Fortunatus%20Wulnye-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/fwulnye/)
 
+## Selected work
 
-## Research & Interests
+### Machine learning on small devices
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Edge%20Intelligence-163D32?style=flat-square" alt="Edge Intelligence"/>
-  <img src="https://img.shields.io/badge/TinyML-163D32?style=flat-square" alt="TinyML"/>
-  <img src="https://img.shields.io/badge/Embedded%20AI-163D32?style=flat-square" alt="Embedded AI"/>
-  <img src="https://img.shields.io/badge/Intelligent%20Sensing-163D32?style=flat-square" alt="Intelligent Sensing"/>
-  <img src="https://img.shields.io/badge/Machine%20Learning-163D32?style=flat-square" alt="Machine Learning"/>
-  <img src="https://img.shields.io/badge/Cybersecurity-163D32?style=flat-square" alt="Cybersecurity"/>
-  <img src="https://img.shields.io/badge/Embedded%20Systems-163D32?style=flat-square" alt="Embedded Systems"/>
-  <img src="https://img.shields.io/badge/Wireless%20Systems-163D32?style=flat-square" alt="Wireless Systems"/>
-  <img src="https://img.shields.io/badge/Software%20Systems-163D32?style=flat-square" alt="Software Systems"/>
-</p>
+- **[Maize disease identification](https://github.com/Fortune-Labs/Comparative_Analysis_of_Tiny_Machine-Learning_Models_for_Maize_Crop_Disease_Identification)**: compares small neural networks for recognising maize leaf diseases. MobileNet reached 97.32% test accuracy. Published in the Journal of Applied Science and Information Technology, 2024.
+- **[GenStorm smart weather station](https://github.com/ITU-AI-ML-in-5G-Challenge/ITU-2024-GenStorm-Submission-Next-Gen-TinyML-Smart-Weather-Station)**: classifies rainfall on the device itself, with no moving parts. Team project and winner of the ITU Next-Gen TinyML Smart Weather Station Challenge, 2024. [Paper](https://doi.org/10.1109/ICAST61769.2024.10856468)
 
+### Connected devices
 
-## Tools & Technologies
+- **[Smart garden](https://github.com/Fortune-Labs/Smart-Garden-Using-Arduino-IoT-Cloud-SGAIoT)**: monitors soil moisture and waters plants using an ESP8266 and Arduino IoT Cloud.
+- **[Bluetooth home automation](https://github.com/Fortune-Labs/Bluetooth-Enabled-IoT-Home-Automation-System-with-Mobile-App-Control)**: an Arduino system controlled from a mobile app. Final-year project.
+- **[Fingerprint attendance](https://github.com/Fortune-Labs/Designing-a-biometric-attendance-system-utilizing-fingerprints-with-Arduino)**: records attendance with a fingerprint sensor, clock module and LCD.
 
-### Scientific Computing & AI
+### Software
 
-<p align="left">
-  <a href="https://www.python.org/">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40" alt="Python"/>
-  </a>
-  &nbsp;
-  <a href="https://www.mathworks.com/products/matlab.html">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matlab/matlab-original.svg" width="40" height="40" alt="MATLAB"/>
-  </a>
-</p>
+- **[Resumate](https://github.com/Fortune-Labs/resumate)** (in progress): a tested Django REST account API and a React front end for a resume-builder app.
 
-<p align="left">
-  <img src="https://img.shields.io/badge/TinyML-Resource--Constrained%20ML-163D32?style=flat-square" alt="TinyML"/>
-  <img src="https://img.shields.io/badge/Machine%20Learning-Research%20%26%20Engineering-163D32?style=flat-square" alt="Machine Learning"/>
-  <img src="https://img.shields.io/badge/Signal%20Processing-Research-163D32?style=flat-square" alt="Signal Processing"/>
-</p>
+## Publications
 
+Selected from seven publications:
 
-### Embedded, Electronics & RF
+- F. A. Wulnye et al. [TinyML Implementation on Microcontrollers: The Case of Maize Leaf Disease Identification](https://doi.org/10.1109/ICTAS59620.2024.10507115). IEEE ICTAS, 2024.
+- D. A. N. Gookyi, F. A. Wulnye et al. [TinyML for smart agriculture: Comparative analysis of TinyML platforms and practical deployment for maize leaf disease identification](https://doi.org/10.1016/j.atech.2024.100490). Smart Agricultural Technology, 2024.
+- D. A. N. Gookyi, F. A. Wulnye et al. [Enabling Intelligence on the Edge: Leveraging Edge Impulse to Deploy Multiple Deep Learning Models on Edge Devices for Tomato Leaf Disease Detection](https://doi.org/10.3390/agriengineering6040203). AgriEngineering, 2024.
 
-<p align="left">
-  <img src="https://img.shields.io/badge/KiCad-PCB%20Design-314CB0?style=flat-square" alt="KiCad"/>
-  <img src="https://img.shields.io/badge/Keysight%20ADS-RF%20%26%20Microwave-BD6B21?style=flat-square" alt="Keysight ADS"/>
-  <img src="https://img.shields.io/badge/Embedded%20Systems-Design%20%26%20Deployment-163D32?style=flat-square" alt="Embedded Systems"/>
-</p>
+## Tools
 
+| Area | Tools |
+| --- | --- |
+| Languages | Python, C, C++, MATLAB, JavaScript, SQL |
+| Machine learning | TensorFlow, TensorFlow Lite, Edge Impulse |
+| Embedded and RF | Arduino, ESP8266, KiCad, Keysight ADS, Proteus |
+| Software | Django, React, Git, Linux |
 
-### Software & Web
+## Research interests
 
-<p align="left">
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript"/>
-  </a>
-  &nbsp;
-  <a href="https://react.dev/">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40" height="40" alt="React"/>
-  </a>
-  &nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="40" height="40" alt="HTML5"/>
-  </a>
-  &nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="40" height="40" alt="CSS3"/>
-  </a>
-  &nbsp;
-  <a href="https://git-scm.com/">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40" height="40" alt="Git"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/Fortune-Labs">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="40" height="40" alt="GitHub"/>
-  </a>
-</p>
-
-
-## Selected Work
-
-### Intelligent Systems & Embedded AI
-
-- **Maize TinyML** — TinyML-oriented disease identification for resource-constrained agricultural sensing.
-- **GenStorm** — TinyML environmental sensing and rainfall classification with local inference.
-
-### Software & Security
-
-Software engineering, systems development, and security research projects live across my repositories. Selected work will be highlighted here as the portfolio evolves.
-
-
-## Publications & Research
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Google%20Scholar-Publications-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar"/>
-  <img src="https://img.shields.io/badge/IEEE%20Xplore-Research-00629B?style=flat-square&logo=ieee&logoColor=white" alt="IEEE Xplore"/>
-  <img src="https://img.shields.io/badge/ScienceDirect-Publications-FF6C00?style=flat-square" alt="ScienceDirect"/>
-</p>
-
-
-## My GitHub Stats
-
-<a href="https://github.com/Fortune-Labs">
-  <img src="https://github-readme-stats.vercel.app/api?username=Fortune-Labs&show_icons=true&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true" alt="Fortunatus Wulnye's GitHub statistics"/>
-</a>
-
-<a href="https://github.com/Fortune-Labs">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Fortune-Labs&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" alt="Fortunatus Wulnye's GitHub contribution streak"/>
-</a>
-
-<a href="https://github.com/Fortune-Labs">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fortune-Labs&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&layout=compact&custom_title=Top%20Languages" alt="Languages used across Fortunatus Wulnye's GitHub repositories"/>
-</a>
-
-
-## Connect
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/fwulnye/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <img src="https://img.shields.io/badge/Portfolio-Research%20%26%20Engineering-163D32?style=flat-square" alt="Portfolio"/>
-  <img src="https://img.shields.io/badge/Google%20Scholar-Research-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar"/>
-</p>
+TinyML and edge AI, embedded systems, RF energy harvesting, computer vision for agriculture, and IoT security.
