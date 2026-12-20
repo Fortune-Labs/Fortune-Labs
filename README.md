@@ -10,7 +10,7 @@ I'm doing a joint Ph.D. between Université de Sherbrooke (Canada) and IMT Atlan
 
 ### Machine learning on small devices
 
-- **[Maize disease identification](https://github.com/Fortune-Labs/Comparative_Analysis_of_Tiny_Machine-Learning_Models_for_Maize_Crop_Disease_Identification)**: compares small neural networks for recognising maize leaf diseases. MobileNet reached 97.32% test accuracy. Published in the Journal of Applied Science and Information Technology, 2024.
+- **[Maize disease identification](https://github.com/Fortune-Labs/Comparative_Analysis_of_Tiny_Machine-Learning_Models_for_Maize_Crop_Disease_Identification)**: compares small neural networks for recognising maize leaf diseases. MobileNet reached 97.32% validation accuracy. Published in the Journal of Applied Science and Information Technology, 2024.
 - **[GenStorm smart weather station](https://github.com/ITU-AI-ML-in-5G-Challenge/ITU-2024-GenStorm-Submission-Next-Gen-TinyML-Smart-Weather-Station)**: classifies rainfall on the device itself, with no moving parts. Team project and winner of the ITU Next-Gen TinyML Smart Weather Station Challenge, 2024. [Paper](https://doi.org/10.1109/ICAST61769.2024.10856468)
 
 ### Connected devices
